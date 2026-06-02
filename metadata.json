@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Hoang Pro Shop Affiliate Store v1.0",
+  "description": "Cửa hàng sản phẩm tiếp thị liên kết TikTok Shop hiện đại, tích hợp Trí tuệ Nhân tạo Gemini để viết bài giới thiệu, kịch bản video review và tạo ảnh sản phẩm bán hàng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
